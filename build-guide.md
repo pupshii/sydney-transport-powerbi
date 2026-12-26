@@ -106,7 +106,9 @@ Formatting: set `MoM %`, `WoW %` and `% of Total` to **Percentage** with 1 decim
 
 ## 4. Theme
 
-Go to **View → Themes → Browse for themes** and pick `ozwatch-theme.json`. It gives you the site's colours, a light grey page and white rounded cards.
+Go to **Design → Themes** (in older versions, **View → Themes**), click the small down arrow at the
+bottom right of the theme gallery, choose **Browse for themes** and pick `ozwatch-theme.json`.
+Download the file from GitHub with **Download raw file**, not "Save page as", which saves HTML. It gives you the site's colours, a light grey page and white rounded cards.
 
 ## 5. The report page
 
